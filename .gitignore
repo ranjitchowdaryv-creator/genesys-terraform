@@ -1,0 +1,10 @@
+# Terraform state
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# Sensitive files
+*.pem
+*.key
+*.secret
+
